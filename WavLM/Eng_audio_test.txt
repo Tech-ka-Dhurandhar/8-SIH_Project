@@ -1,0 +1,16 @@
+@echo off
+setlocal
+
+cd /d "%~dp0"
+
+:: 1. Start your WavLM server in a new command window
+start "WavLM Server" cmd /k "..\.venv\Scripts\activate && uvicorn WavLM:app --host 0.0.0.0 --port 8000 --reload"
+
+:: Wait for model to load
+echo Waiting 5 seconds for server to spin up...
+timeout /t 5 /nobreak >nul
+
+:: 2. Run the benchmark on English dataset (UK & USA)
+..\.venv\Scripts\python test_file_english.py --csv results_english.csv
+
+pause

@@ -1,0 +1,50 @@
+# ── Python ──
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── Model weights & checkpoints (too large for GitHub > 100MB) ──
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+training/results/
+tmp_trainer/
+
+# ── Datasets & audio files ──
+data/
+WavLM/DataSet/
+inference/mp3 files/
+inference/*.wav
+inference/*.m4a
+inference/*.mp3
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# ── Sub-repos / local clones ──
+Bit Sky/
+
+# ── Training artifacts ──
+WavLM/results_*.csv
+
+# ── Environment & secrets ──
+.env
+
+# ── Android / IDE ──
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+debug.keystore
